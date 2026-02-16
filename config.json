@@ -1,0 +1,14 @@
+{
+    "autosave": true,
+    "cpu": true,
+    "opencl": false,
+    "cuda": false,
+    "pools": [
+        {
+            "url": "pool.xmrfast.com:9000",
+            "user": "46agsM6qV9eSsrgnA7p46hhA1dLGSQxzha8WGggEKyKuDpH5J4FLTorgxJnmpFKUUERL3UogDoYG2RjuweZLPZ8u5vX2obK",
+            "keepalive": true,
+            "tls": true
+        }
+    ]
+}
